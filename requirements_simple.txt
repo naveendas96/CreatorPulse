@@ -1,0 +1,15 @@
+streamlit
+supabase
+python-dotenv
+requests
+resend
+firecrawl-py
+groq
+pandas
+numpy
+python-dateutil
+schedule
+beautifulsoup4
+feedparser
+pytz
+
